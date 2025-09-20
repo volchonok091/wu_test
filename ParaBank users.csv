@@ -1,0 +1,6 @@
+First Name,Last Name,Address,City,State,Zip Code,Phone Number,SSN,Username,Password,Account Type,Initial Deposit,Extra1,Extra2,Extra3,Extra4,Extra5,Extra6,Extra7,Extra8,Extra9,Extra10,Extra11,Extra12,Extra13,Extra14,DOB,Debit Card,CVV
+Alice,Smith,123 Maple St,Springfield,IL,62704,2175551234,123-45-6789,alice_smith_qa1_new,SecurePass123!,Checking,500,,,,,,,,,,,,,,,1980-01-01,4992 4691 5813 6190,606
+Bob,Taylor,456 Oak Ave,Lincoln,NE,68508,4025555678,987-65-4321,bob_taylor_qa1_new,SecureBob!2024,Savings,1200,,,,,,,,,,,,,,,1990-02-01,5593 0587 5582 8985,791
+Charlie,Brown,789 Elm St,Denver,CO,80203,3035557890,111-22-3333,charlie_b_qa1_new,Ch@rlie2023,Checking,750,,,,,,,,,,,,,,,2000-05-08,6011 4801 2447 3885,813
+Dana,White,789 Pine Rd,Austin,TX,73301,5125552468,222-33-4444,dana_white_qa1_new,DanaSecure!,Savings,1200,,,,,,,,,,,,,,,1987-02-28,3736 2046 8688 3634,627
+Eve,Johnson,321 Birch Blvd,Seattle,WA,98101,2065551357,333-44-5555,eve_johnson_qa1_new,Eve@2023,Checking,950,,,,,,,,,,,,,,,1950-05-20,3749 7252 4917 4193,285
